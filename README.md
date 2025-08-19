@@ -44,7 +44,7 @@ src/
 ## SSR Implementation Attempt.
 
 I encountered significant challenges with TanStack Router v1's SSR implementation. The router has an internal Suspense-based rendering system that created hydration mismatches between server and client. I systematically tried multiple approaches including router state injection, waiting for router ready states, and direct route tree rendering, but couldn't achieve proper state synchronization.
-Due to time constraints i decided to leave this and not put more hours on getting this to work.
+Due to time constraints I decided to leave this and not put more hours on getting this to work.
 
 ## What's Not Finished
 
