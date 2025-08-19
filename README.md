@@ -1,3 +1,12 @@
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
 ### React 19 + Vite + TanStack Router
 
 I chose to step away from the mainstream frameworks (Next.js, Remix) and build with a more modern, lightweight stack. This is the first time I'm trying this setup and that is why I got in some trouble with SSR, more about that down below.
@@ -34,22 +43,13 @@ src/
 
 ## SSR Implementation Attempt.
 
-I encountered significant challenges with TanStack Router v1's SSR implementation. The router has an internal Suspense-based rendering system that created hydration mismatches between server and client. I systematically tried multiple approaches including router state injection, waiting for router ready states, and direct route tree rendering, but couldn't achieve proper state synchronization
+I encountered significant challenges with TanStack Router v1's SSR implementation. The router has an internal Suspense-based rendering system that created hydration mismatches between server and client. I systematically tried multiple approaches including router state injection, waiting for router ready states, and direct route tree rendering, but couldn't achieve proper state synchronization.
 Due to time constraints i decided to leave this and not put more hours on getting this to work.
 
 ## What's Not Finished
 
 - **SSR**: Abandoned due to TanStack Router v1 limitations
 - **Advanced filtering**: Basic price filtering is implemented, but could be extended
-
-## 🚀 Getting Started
-
-```bash
-npm install
-npm run dev
-```
-
-The app will be available at `http://localhost:5173`
 
 ## Trade-offs Made
 
